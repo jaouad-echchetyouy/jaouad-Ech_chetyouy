@@ -1,247 +1,248 @@
-# jaouad-Ech_chetyouy
-My Data Science &amp; AI Portfolio
+# Jaouad Ech-chetyouy | Data Science & AI Portfolio
 
-<h1 align="center">Bonjour, je suis Jaouad Ech-chetyouy 👋</h1>
+<div align="center">
 
-<h3 align="center">
-  Étudiant en Master Web Intelligent et Science de Données (WISD)
-</h3>
+# JAOUAD ECH-CHETYOUY
 
-<p align="center">
-  Passionné par la Data Science, l'Intelligence Artificielle,
-  le Machine Learning, le Deep Learning et les systèmes de recommandation.
-</p>
+### Master Student | Data Science | Machine Learning | Artificial Intelligence
 
-<p align="center">
+<a href="https://readme-typing-svg.demolab.com">
+  <img src="https://readme-typing-svg.demolab.com?font=Roboto&weight=500&size=22&duration=3000&pause=1000&color=2F81F7&center=true&vCenter=true&width=700&lines=Data+Science+%26+Artificial+Intelligence;Machine+Learning+%26+Deep+Learning;Natural+Language+Processing;Recommender+Systems+%26+Multimodal+AI" alt="Animated introduction"/>
+</a>
+
+<p>
   <a href="https://github.com/jaouad-echchetyouy">
-    <img src="https://img.shields.io/badge/GitHub-Profile-181717?style=for-the-badge&logo=github" alt="GitHub"/>
+    <img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white"/>
   </a>
-  <a href="[https://www.linkedin.com/](https://www.linkedin.com/in/jaouad-echchetyouy-b09196373/)">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin" alt="LinkedIn"/>
+  <a href="https://www.linkedin.com/in/jaouad-echchetyouy-b09196373/">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white"/>
+  </a>
+  <a href="mailto:jaouad.echchetyouy1@gmail.com">
+    <img src="https://img.shields.io/badge/Email-EA4335?style=flat-square&logo=gmail&logoColor=white"/>
   </a>
 </p>
 
----
+**Fès, Morocco | Open to PFE Internship Opportunities**
 
-## 👨‍💻 À propos de moi
-
-Je suis étudiant en **Master Web Intelligent et Science de Données (WISD)** à la Faculté des Sciences Dhar Mehraz, Université Sidi Mohamed Ben Abdellah de Fès.
-
-Titulaire d'une Licence en Sciences Mathématiques et Informatique, je m'intéresse particulièrement à la conception, au développement et à l'évaluation de solutions intelligentes basées sur les données.
-
-Mon objectif est de mettre en pratique mes connaissances en Data Science et en Intelligence Artificielle à travers des projets concrets, des expérimentations et des travaux de recherche.
-
-- 🎓 Formation : Master WISD.
-- 📍 Localisation : Fès, Maroc.
-- 📊 Domaine principal : Data Science & Intelligence Artificielle.
-- 🤖 Intérêts : Machine Learning, Deep Learning, NLP et Recommender Systems.
-- 🔬 Intérêt particulier pour la recherche et l'innovation en IA.
-- 💼 Objectif : Stage PFE en Data Science, IA ou Machine Learning.
+</div>
 
 ---
 
-## 🧠 Domaines de compétences
+## About Me
 
-### 📊 Data Science
-- Exploration et analyse de données (EDA).
-- Nettoyage et prétraitement des données.
-- Analyse statistique et visualisation.
-- Feature Engineering.
-- Évaluation et interprétation des modèles.
+I am a Master's student in **Web Intelligence and Data Science (WISD)** at the Faculty of Sciences Dhar Mehraz, University of Sidi Mohamed Ben Abdellah, Fès.
 
-### 🤖 Machine Learning
-- Régression et classification.
-- Apprentissage supervisé et non supervisé.
-- Decision Trees, Random Forest et XGBoost.
-- Clustering et réduction de dimensionnalité.
-- Validation croisée et optimisation des hyperparamètres.
+With an academic background in Mathematics and Computer Science, I am interested in developing intelligent solutions through data analysis, machine learning algorithms and artificial intelligence.
 
-### 🧬 Deep Learning
-- Réseaux de neurones artificiels (ANN).
-- Convolutional Neural Networks (CNN).
-- Architectures de classification d'images.
-- Embeddings et représentations vectorielles.
-- Architectures multimodales.
+My interests include:
 
-### 💬 NLP & Generative AI
-- Traitement automatique du langage naturel.
-- Text preprocessing et Tokenization.
-- Word Embeddings et Transformers.
-- Classification de textes.
-- Intégration des API de modèles de langage (LLM).
+- Data Science and Statistical Analysis
+- Machine Learning and Predictive Modeling
+- Deep Learning and Neural Networks
+- Natural Language Processing and Generative AI
+- Recommender Systems and Multimodal Learning
 
-### 🎯 Recommender Systems
-- Collaborative Filtering.
-- Content-Based Filtering.
-- Memory-Based Recommendation.
-- Similarity Measures.
-- Session-Based Recommendation.
-- Multimodal Recommendation.
-- CTR Prediction.
+**Current objective:** Seeking a final-year internship (PFE) in Data Science, Artificial Intelligence or Machine Learning.
 
 ---
 
-## 🛠️ Technologies & Outils
+## Technical Skills
 
-### Langages de programmation
+### Programming Languages
+
 <p>
-  <img src="https://skillicons.dev/icons?i=python,java,js,html,css,sql" />
+<img src="https://skillicons.dev/icons?i=python,java,js,html,css,mysql&theme=light"/>
 </p>
 
-### Data Science & Machine Learning
+### Data Science and Machine Learning
+
 <p>
-  <img src="https://skillicons.dev/icons?i=tensorflow,pytorch,sklearn" />
+<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"/>
+<img src="https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white"/>
+<img src="https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white"/>
+<img src="https://img.shields.io/badge/Scikit--Learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white"/>
+<img src="https://img.shields.io/badge/Matplotlib-11557C?style=flat-square"/>
+<img src="https://img.shields.io/badge/Seaborn-4C72B0?style=flat-square"/>
 </p>
 
-### Développement & Bases de données
+### Deep Learning and AI
+
 <p>
-  <img src="https://skillicons.dev/icons?i=flask,spring,mysql,sqlite,git,github,docker" />
+<img src="https://skillicons.dev/icons?i=tensorflow,pytorch&theme=light"/>
+<img src="https://img.shields.io/badge/Generative_AI-412991?style=flat-square"/>
+<img src="https://img.shields.io/badge/NLP-0A66C2?style=flat-square"/>
+<img src="https://img.shields.io/badge/Transformers-FFD21E?style=flat-square"/>
 </p>
 
-### Environnement de travail
+### Web Development and Tools
+
 <p>
-  <img src="https://skillicons.dev/icons?i=vscode,idea,pycharm,jupyter" />
+<img src="https://skillicons.dev/icons?i=flask,spring,mysql,sqlite,docker,git,github,vscode,idea&theme=light"/>
 </p>
 
-Autres outils : Pandas, NumPy, Matplotlib, Seaborn, BeautifulSoup, Chart.js, Google Colab.
-
 ---
 
-## 🚀 Projets réalisés
+## Areas of Interest
 
-### 1. MM-CTR – Multimodal Click-Through Rate Prediction
-
-**Domaine :** Multimodal Machine Learning & Recommender Systems.
-
-Projet consacré à la prédiction du taux de clic (CTR) en exploitant différentes représentations des éléments et des informations multimodales.
-
-**Travaux réalisés :**
-- Exploration et préparation des données.
-- Exploitation des représentations vectorielles des items.
-- Expérimentation avec des architectures de prédiction CTR.
-- Étude des approches de fusion multimodale.
-- Évaluation des performances des modèles.
-
-**Technologies :** Python, Pandas, NumPy, Deep Learning, Google Colab.
-
-🔗 Repository : À compléter.
-
----
-
-### 2. OTTO – Session-Based Recommendation System
-
-**Domaine :** Recommender Systems & Machine Learning.
-
-Étude et développement d'un système de recommandation basé sur les interactions des utilisateurs pendant leurs sessions.
-
-**Objectifs :**
-- Analyser les comportements des utilisateurs.
-- Identifier les relations entre les interactions.
-- Prédire les prochains articles susceptibles d'intéresser un utilisateur.
-- Étudier les approches de recommandation basées sur les sessions.
-
-**Technologies :** Python, Pandas, NumPy, Scikit-learn.
-
-🔗 Repository : À compléter.
-
----
-
-### 3. JobHub – Intelligent Internship Recommendation Platform
-
-**Domaine :** Artificial Intelligence & Web Development.
-
-Plateforme intelligente destinée à collecter, analyser et recommander des offres de stages en fonction des profils et des compétences des candidats.
-
-**Fonctionnalités :**
-- Collecte automatisée des offres de stage.
-- Gestion des profils utilisateurs.
-- Recommandation d'offres avec TF-IDF et Cosine Similarity.
-- Assistant conversationnel basé sur les LLM.
-- Tableau de bord de suivi.
-- Notifications des nouvelles opportunités.
-
-**Technologies :** Python, Flask, SQLite, Scikit-learn, BeautifulSoup, HTML, CSS, JavaScript.
-
-🔗 Repository : À compléter.
-
----
-
-### 4. Traduction Anglais – Darija Marocaine
-
-**Domaine :** NLP & Generative AI.
-
-Application de traduction permettant de convertir des textes anglais en Darija marocaine avec intégration d'un modèle de langage.
-
-**Fonctionnalités :**
-- API REST pour la traduction.
-- Intégration de Gemini API.
-- Extension Chrome avec Manifest V3.
-- Interface de traduction accessible depuis le navigateur.
-
-**Technologies :** Java, JAX-RS, Gemini API, JavaScript, Chrome Extension.
-
-🔗 Repository :
-https://github.com/jaouad-echchetyouy/Mis-AplicationTraduction-darija
-
----
-
-### 5. Gestion Virtuelle d'un Bureau d'Avocat
-
-**Domaine :** Software Engineering & Web Development.
-
-Application web destinée à faciliter la gestion des activités d'un cabinet d'avocat.
-
-**Fonctionnalités :**
-- Gestion des utilisateurs et des rôles.
-- Gestion des clients et des dossiers.
-- Organisation des activités du cabinet.
-- Gestion des accès et des permissions.
-
-**Technologies :** Java, Spring Boot, MySQL, Hibernate, Thymeleaf, Spring Security.
-
-🔗 Repository : À compléter.
-
----
-
-## 🎓 Formation académique
-
-| Diplôme | Établissement |
+| Domain | Topics |
 |---|---|
-| Master Web Intelligent et Science de Données (WISD) | Faculté des Sciences Dhar Mehraz – Fès |
-| Licence Sciences Mathématiques et Informatique | Université Sidi Mohamed Ben Abdellah |
-| DEUG Sciences Mathématiques et Informatique | Faculté des Sciences Dhar Mehraz |
-| Baccalauréat | 2022 |
+| Data Science | EDA, Data Cleaning, Feature Engineering, Statistics |
+| Machine Learning | Classification, Regression, Clustering, Ensemble Learning |
+| Deep Learning | ANN, CNN, Neural Networks, Multimodal Models |
+| NLP | Text Processing, Embeddings, Transformers, LLMs |
+| Recommender Systems | Collaborative Filtering, Content-Based Filtering, Session-Based Recommendation |
+| Artificial Intelligence | Generative AI, Intelligent Applications, Predictive Modeling |
 
 ---
 
-## 📈 Statistiques GitHub
+## Featured Projects
 
-<p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=jaouad-echchetyouy&show_icons=true&theme=github_dark&hide_border=true" alt="Statistiques GitHub"/>
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=jaouad-echchetyouy&layout=compact&theme=github_dark&hide_border=true" alt="Langages les plus utilisés"/>
-</p>
+### 01. MM-CTR — Multimodal Click-Through Rate Prediction
 
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=jaouad-echchetyouy&theme=github-dark-blue&hide_border=true" alt="GitHub Streak"/>
-</p>
+**Domain:** Multimodal Machine Learning and Recommender Systems
 
----
+A research-oriented project focused on predicting Click-Through Rate (CTR) by leveraging multimodal item representations and machine learning architectures.
 
-## 📫 Contact
+**Key contributions:**
+- Data exploration and preprocessing.
+- Analysis of item embeddings and multimodal features.
+- Experimentation with CTR prediction architectures.
+- Study of multimodal feature fusion.
+- Model evaluation and performance analysis.
 
-Je suis ouvert aux opportunités de stage PFE, aux collaborations académiques et aux projets dans les domaines de la Data Science et de l'Intelligence Artificielle.
+**Technologies:** Python, Pandas, NumPy, Deep Learning, Google Colab.
 
-- 📧 Email : jaouad.echchetyouy@usmba.ac.ma
-- 💼 LinkedIn :https://www.linkedin.com/in/jaouad-echchetyouy-b09196373/
-- 🐙 GitHub : https://github.com/jaouad-echchetyouy
-- 📍 Fès, Maroc.
+**Repository:** [MM-CTR Project](#)
 
 ---
 
-<p align="center">
-  <b>« Transformer les données en connaissances et les connaissances en solutions intelligentes. »</b>
-</p>
+### 02. OTTO — Session-Based Recommendation System
 
-<p align="center">
-  Merci de visiter mon profil GitHub !
-</p>
+**Domain:** Machine Learning and Recommender Systems
+
+Implementation and study of recommendation approaches based on user session interactions.
+
+**Objectives:**
+- Analyze user behavior and interaction sequences.
+- Identify relationships between items.
+- Predict users' next interactions.
+- Explore session-based recommendation algorithms.
+- Evaluate recommendation performance.
+
+**Technologies:** Python, Pandas, NumPy, Scikit-learn.
+
+**Repository:** [OTTO Recommendation Project](#)
+
+---
+
+### 03. JobHub — Intelligent Internship Recommendation Platform
+
+**Domain:** Artificial Intelligence and Web Development
+
+An intelligent platform designed to collect internship opportunities and recommend relevant offers according to candidate profiles and skills.
+
+**Main features:**
+- Automated internship offer collection.
+- User profile management.
+- TF-IDF and Cosine Similarity recommendation.
+- LLM-based conversational assistant.
+- Interactive analytics dashboard.
+- Email notifications.
+
+**Technologies:** Python, Flask, SQLite, Scikit-learn, BeautifulSoup, JavaScript, Chart.js.
+
+**Repository:** [JobHub Project](#)
+
+---
+
+### 04. English to Moroccan Darija Translation
+
+**Domain:** NLP and Generative AI
+
+A translation application designed to translate English text into Moroccan Darija using a language model API.
+
+**Main features:**
+- REST API for translation.
+- Gemini API integration.
+- Chrome extension using Manifest V3.
+- Browser-based translation interface.
+
+**Technologies:** Java, JAX-RS, Gemini API, JavaScript.
+
+**Repository:** [Darija Translation](https://github.com/jaouad-echchetyouy/Mis-AplicationTraduction-darija)
+
+---
+
+### 05. Virtual Lawyer Office Management
+
+**Domain:** Software Engineering and Web Development
+
+A web application designed to manage the activities and administrative operations of a law firm.
+
+**Main features:**
+- User and role management.
+- Client and case management.
+- Access control and authentication.
+- Office activity management.
+
+**Technologies:** Java, Spring Boot, MySQL, Hibernate, Thymeleaf, Spring Security.
+
+**Repository:** [Lawyer Office Management](#)
+
+---
+
+## Academic Background
+
+| Degree | Institution |
+|---|---|
+| Master's in Web Intelligence and Data Science (WISD) | Faculty of Sciences Dhar Mehraz, Fès |
+| Bachelor's in Mathematics and Computer Science | University Sidi Mohamed Ben Abdellah |
+| DEUG in Mathematics and Computer Science | Faculty of Sciences Dhar Mehraz |
+| Baccalaureate | 2022 |
+
+---
+
+## GitHub Statistics
+
+<div align="center">
+
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=jaouad-echchetyouy&show_icons=true&theme=github_dark&hide_border=true&rank_icon=github" alt="GitHub statistics"/>
+
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=jaouad-echchetyouy&layout=compact&theme=github_dark&hide_border=true" alt="Top languages"/>
+
+<img width="90%" src="https://streak-stats.demolab.com?user=jaouad-echchetyouy&theme=github-dark-blue&hide_border=true" alt="Contribution streak"/>
+
+</div>
+
+---
+
+## Contribution Activity
+
+<div align="center">
+
+<img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=jaouad-echchetyouy&theme=github-compact&hide_border=true" alt="GitHub contribution activity"/>
+
+</div>
+
+---
+
+## Portfolio and Contact
+
+I am interested in research projects, technical collaborations and professional opportunities in Data Science and Artificial Intelligence.
+
+**Current objective:** Final-year internship (PFE) in Data Science, AI or Machine Learning.
+
+- **Location:** Fès, Morocco
+- **Email:** jaouad.echchetyouy1@gmail.com
+- **LinkedIn:** [Jaouad Ech-chetyouy](https://www.linkedin.com/in/jaouad-echchetyouy-b09196373/)
+- **GitHub:** [jaouad-echchetyouy](https://github.com/jaouad-echchetyouy)
+
+---
+
+<div align="center">
+
+### Transforming Data into Intelligent Solutions
+
+<img src="https://komarev.com/ghpvc/?username=jaouad-echchetyouy&style=flat-square&color=blue" alt="Profile views"/>
+
+</div>
