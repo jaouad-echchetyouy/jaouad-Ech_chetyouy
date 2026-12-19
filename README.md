@@ -16,7 +16,7 @@ My Data Science &amp; AI Portfolio
   <a href="https://github.com/jaouad-echchetyouy">
     <img src="https://img.shields.io/badge/GitHub-Profile-181717?style=for-the-badge&logo=github" alt="GitHub"/>
   </a>
-  <a href="https://www.linkedin.com/">
+  <a href="[https://www.linkedin.com/](https://www.linkedin.com/in/jaouad-echchetyouy-b09196373/)">
     <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin" alt="LinkedIn"/>
   </a>
 </p>
@@ -231,8 +231,8 @@ Application web destinée à faciliter la gestion des activités d'un cabinet d'
 
 Je suis ouvert aux opportunités de stage PFE, aux collaborations académiques et aux projets dans les domaines de la Data Science et de l'Intelligence Artificielle.
 
-- 📧 Email : jaouad.echchetyouy1@gmail.com
-- 💼 LinkedIn : À compléter avec ton URL LinkedIn.
+- 📧 Email : jaouad.echchetyouy@usmba.ac.ma
+- 💼 LinkedIn :https://www.linkedin.com/in/jaouad-echchetyouy-b09196373/
 - 🐙 GitHub : https://github.com/jaouad-echchetyouy
 - 📍 Fès, Maroc.
 
